@@ -5,9 +5,9 @@
   https://raw.githubusercontent.com/dandi/schema/master/releases/0.7.0/context.json
 about: []
 access:
-- embargoedUntil: '2028-12-16'
+- embargoedUntil: '2026-12-31'
   schemaKey: AccessRequirements
-  status: dandi:EmbargoedAccess
+  status: dandi:OpenAccess
 assetsSummary:
   approach:
   - name: electrophysiological approach
